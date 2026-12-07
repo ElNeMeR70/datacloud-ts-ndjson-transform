@@ -1,0 +1,9 @@
+{
+  "name": "@elnemer/datacloud-ts-ndjson-transform",
+  "version": "1.0.0",
+  "description": "Streaming newline-delimited JSON chunk splitter handling arbitrary TCP/fetch boundaries.",
+  "type": "module",
+  "main": "index.mjs",
+  "scripts": { "test": "node --test" },
+  "license": "MIT"
+}
